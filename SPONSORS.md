@@ -27,7 +27,7 @@ added, removed or renamed, send a message on Patreon.
 
 *No listings yet.*
 
-## Supporters — $2/month
+## Supporters — $3/month
 
 *No listings yet.*
 
