@@ -29,13 +29,9 @@ added, removed or renamed, send a message on Patreon.
 
 ## Supporters — $3/month
 
-*No listings yet.*
+- CryoSting520
+- Javlonbeck Rustamoff
 
 ## One-time contributions
 
 *No listings yet.*
-
----
-
-Patron credits are not live yet: the page is in a testing phase. This list
-will be filled in as soon as they open.
