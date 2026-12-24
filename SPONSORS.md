@@ -25,12 +25,11 @@ added, removed or renamed, send a message on Patreon.
 
 ## Fighters — $5/month
 
-*No listings yet.*
+- Javlonbeck Rustamoff
 
 ## Supporters — $3/month
 
 - CryoSting520
-- Javlonbeck Rustamoff
 
 ## One-time contributions
 
